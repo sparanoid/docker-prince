@@ -1,4 +1,4 @@
-FROM alpine:3.23.4
+FROM alpine:3.25.0
 
 WORKDIR /app
 
